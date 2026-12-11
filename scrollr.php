@@ -1,24 +1,27 @@
 <?php
 /**
- * Plugin Name:         Scrollr
- * Description:         Scroll smoothly to a page's section.
- *
- * PHP version  7.4
- *
+ * Scrollr - Scroll smoothly to a page's section.
+ * 
  * @category Scrolling
  * @package  Scrollr
  * @author   MaxPressy <webmaster@maxpressy.com>
  * @license  GPL v2 or later
  * @link     maxpressy.com
- *
+ * 
+ * @wordpress-plugin
+ * Plugin Name:         Scrollr
+ * Plugin URI:          https://maxpressy.com/scrollr/
+ * Description:         Scroll smoothly to a page's section.
+ * Version:             1.0.8
+ * Requires at least:   5.8
+ * Requires PHP:        8.0
+ * 
  * Author:              MaxPressy
  * Author URI:          https://maxpressy.com
  * License:             GPL v2 or later
  * License URI:         https://www.gnu.org/licenses/gpl-2.0.html
- * Version:             1.0.7
  * Text Domain:         scrollr
- * Domain Path:         none, no strings to translate yet.
- * Requires at least:   5.8
+ * Domain Path:         /languages
  */
 
 if (! defined('ABSPATH') ) {

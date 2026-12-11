@@ -1,10 +1,10 @@
 === Scrollr ===
 Contributors: MaxPressy
 Tags: navigation, back-to-top, onepage, page scrolling, scroll
-Tested up to: 6.9
-Stable tag: 1.0.7
+Stable tag: 1.0.8
+Tested up to: 7.2
 Requires at least: 5.8
-Requires PHP: 7.4
+Requires PHP: 8.0
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -62,6 +62,9 @@ Create a back to top button/link:
 
 
 == Changelog ==
+= 1.0.8 - 2026-12-11 =
+* Minimum PHP version set to 8.0
+
 = 1.0.7 - 2024-11-29 =
 * Fix: Text domain loading, due to the missing parameters on the get_plugin_data
 
